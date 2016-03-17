@@ -16,7 +16,7 @@ Welcome to the react-study wiki!
 * [Shiv](http://webdir.tistory.com/81)
 
 #### 참고
-* [w3schools HTML](www.w3schools.coma/html/default.asp)
+* [w3schools HTML](http://www.w3schools.com/html/default.asp)
 * [MDN HTML (하이퍼텍스트 마크업 언어)](https://developer.mozilla.org/ko/docs/Web/HTML)
 
 ### CSS
