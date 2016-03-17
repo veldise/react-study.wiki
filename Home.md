@@ -8,3 +8,14 @@ Welcome to the react-study wiki!
 
 #### 시작
 * [React - 시작해보기](http://reactkr.github.io/react/docs/getting-started-ko-KR.html)
+
+### HTML5
+#### Support
+* [조건부 주석](http://webdir.tistory.com/451)
+* [FOUC(Flash of Unstyled Content)](http://webdir.tistory.com/416)
+* [Shiv](http://webdir.tistory.com/81)
+#### 참고
+* [w3schools HTML](www.w3schools.coma/html/default.asp)
+* [MDN HTML (하이퍼텍스트 마크업 언어)](https://developer.mozilla.org/ko/docs/Web/HTML)
+
+### CSS
